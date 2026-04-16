@@ -1,0 +1,10 @@
+.ProductDescription {
+  margin: 3px 0;
+}
+
+.ProductDescription h4 {
+  font-size: 13px;
+  font-weight: 400;
+  color: #555;
+  line-height: 1.3;
+}

@@ -1,0 +1,10 @@
+.ProductName {
+  margin: 6px 0;
+}
+
+.ProductName h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+  line-height: 1.3;
+}

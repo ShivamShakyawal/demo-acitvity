@@ -1,0 +1,31 @@
+.ProductPrice {
+  margin-top: 10px;
+  background-color: #e0c367;
+  border-radius:20px;
+}
+
+/* container for both prices */
+.ProductPrice span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+/* discounted price (highlighted) */
+.ProductPrice span h4:first-child {
+  font-size: 18px;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+/* original price (cut / faded) */
+.ProductPrice span h4:last-child {
+  font-size: 14px;
+  color: #888;
+  text-decoration: line-through;
+}
+
+.ProductPrice span h4::before {
+  content: "₹ ";
+}

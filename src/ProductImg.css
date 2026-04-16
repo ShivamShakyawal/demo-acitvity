@@ -1,0 +1,31 @@
+.ProductImg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.ProductImg img {
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+}
+
+
+
+
+
+
+
+/* .ProductImg {
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ProductImg img {
+  max-width: 100%;
+  max-height: 130px;
+  object-fit: contain;
+} */

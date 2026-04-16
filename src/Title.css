@@ -1,0 +1,14 @@
+.Title {
+  text-align: center;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.Title h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: wheat;
+  border-bottom: 3px solid #f0c14b;
+  display: inline-block;
+  padding-bottom: 8px;
+}
